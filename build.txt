@@ -1,0 +1,4 @@
+displayName = 积分回收商店PointRecycleShop
+author = 只剩原先1/10的价值了
+version = 0.1.2.0
+modReferences = SilkyUIFramework,PointShop

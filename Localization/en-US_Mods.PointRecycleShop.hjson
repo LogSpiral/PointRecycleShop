@@ -1,0 +1,18 @@
+RecycleUI: {
+	Title: Point Recycle Shop
+	Sell: Sell
+	CantSell: CantSell
+}
+
+Configs: {
+	PointRecycleConfig: {
+		DisplayName: Point Recycle Config
+
+		AutoRecycleItems: {
+			Label: Auto Recycle List
+			Tooltip: The item in list will auto turn to points when pick up
+		}
+	}
+}
+
+Keybinds.OpenRecycleShop.DisplayName: Open Point Recycle Shop

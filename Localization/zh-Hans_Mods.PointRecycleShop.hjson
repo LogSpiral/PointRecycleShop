@@ -1,0 +1,18 @@
+RecycleUI: {
+	Title: 积分回收商店
+	Sell: 出售
+	CantSell: 无法出售
+}
+
+Configs: {
+	PointRecycleConfig: {
+		DisplayName: 积分回收设置
+
+		AutoRecycleItems: {
+			Label: 自动回收列表
+			Tooltip: 列表中的物品捡起时自动转积分
+		}
+	}
+}
+
+Keybinds.OpenRecycleShop.DisplayName: 打开积分回收商店

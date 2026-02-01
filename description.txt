@@ -1,0 +1,6 @@
+﻿以原价1/10的价格回收道具
+打怪爆神装，装备秒回收，泰好玩辣，你也来试试吧！（
+默认按K打开回收面板，请设置按键
+
+Recycle the items to pointcoin in 1/10 of the price
+Press K to open recycle ui, please set a keybind.

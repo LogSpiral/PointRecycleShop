@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<!-- Import tModLoader mod properties -->
+	<Import Project="..\tModLoader.targets" />
+
+	<!-- General -->
+	<PropertyGroup>
+		
+	</PropertyGroup>
+	<ItemGroup>
+	  <ProjectReference Include="..\PointShop\PointShop.csproj" />
+	  <ProjectReference Include="..\SilkyUIAnalyzer\SilkyUIAnalyzer.csproj">
+	  	<OutputItemType>Analyzer</OutputItemType>
+	  	<ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+	  </ProjectReference>
+	  <ProjectReference Include="..\SilkyUIFramework\SilkyUIFramework.csproj" />
+	  <AdditionalFiles Include="**/*.xml" Exclude="bin/**/*;obj/**/*" Pack="true" ModPath="%(Identity)" />
+	</ItemGroup>
+	<!-- References -->
+
+</Project>

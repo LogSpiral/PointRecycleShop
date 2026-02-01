@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11217.181 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PointRecycleShop", "PointRecycleShop.csproj", "{D6D704F3-3DC7-B116-34B2-B9C78F92FAA2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SilkyUIFramework", "..\SilkyUIFramework\SilkyUIFramework.csproj", "{DBC39E7A-D6AC-73B0-341E-356E56209720}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PointShop", "..\PointShop\PointShop.csproj", "{5A6029B7-F373-E88A-F663-FB321180B20F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SilkyUIAnalyzer", "..\SilkyUIAnalyzer\SilkyUIAnalyzer.csproj", "{7CF18AA7-776A-3D45-5158-EE7119B3706D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6D704F3-3DC7-B116-34B2-B9C78F92FAA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6D704F3-3DC7-B116-34B2-B9C78F92FAA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6D704F3-3DC7-B116-34B2-B9C78F92FAA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6D704F3-3DC7-B116-34B2-B9C78F92FAA2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBC39E7A-D6AC-73B0-341E-356E56209720}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBC39E7A-D6AC-73B0-341E-356E56209720}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBC39E7A-D6AC-73B0-341E-356E56209720}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBC39E7A-D6AC-73B0-341E-356E56209720}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A6029B7-F373-E88A-F663-FB321180B20F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A6029B7-F373-E88A-F663-FB321180B20F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A6029B7-F373-E88A-F663-FB321180B20F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A6029B7-F373-E88A-F663-FB321180B20F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CF18AA7-776A-3D45-5158-EE7119B3706D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CF18AA7-776A-3D45-5158-EE7119B3706D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CF18AA7-776A-3D45-5158-EE7119B3706D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CF18AA7-776A-3D45-5158-EE7119B3706D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4F9CA80F-9A1A-4831-98EE-2F4A93ED5C14}
+	EndGlobalSection
+EndGlobal

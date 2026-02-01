@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Body Class="PointRecycleShop.RecycleUI" FitWidth="true" FitHeight="true" Left="50#" Top="50#" Gap="0" BorderRadius="8" Border="2" CrossAlignment="Stretch">
+	<DraggableView Name="TitlePanel" Width="300px" Height="40px" BorderRadius="8 8 0 0" MainAlignment="SpaceBetween">
+		<TextView Name="TitleText" TextAlign="0 0.5" TextScale="0.45" Width="25%" Height="100%" Padding="12 0" />
+		<Cross Name="CloseButton" Width="24px" Height="100%" Padding="12 0" CrossSize = "22" CrossRounded = "3.5" BoxSizing="Content"/>
+	</DraggableView>
+	<HR/>
+	<ElementGroup Name="MainPanel" FitWidth="true" Height="150px" BorderRadius = "0 0 8 8" FlexDirection ="Row" CrossAlignment="Center">
+		<ItemSlot Name="ItemSlot" Width="120px" Margin="12" Height="120px" ItemAlign="0.5" Border = "2" BorderRadius="16" />
+		<ElementGroup Name="MaskPanel" FlexGrow="1" Height="100%" FlexDirection ="Column"
+					  CrossAlignment="Center" MainAlignment="Center" Gap="12">
+			<ElementGroup Name="PricePanel" FlexDirection="Row" MainAlignment="Center"
+						  CrossAlignment="Start" Width="50%" Height="28px">
+				<Image Name="EnvironmentIcon" Width="30px" Height="30px" ImageAlign="0 0.5"/>
+				<ItemSlot Name="CoinSlot" ItemAlign ="0 0.5" ItemScale = "0.8" ItemInteractive="false" Width="20px" Height="100%"/>
+				<TextView Name="PricesText" TextAlign="0.5 0.5" TextScale = "0.8" Height="100%"/>
+			</ElementGroup>
+			<ElementGroup Name="SellButton" BorderRadius="4 4 4 4" FlexDirection="Row" MainAlignment="Center" CrossAlignment="Start"
+					Gap="0" Border = "2" Width="75%" Height="36px">
+				<TextView Name="SellText" TextAlign="0 0.5" Width="100%" Height="100%" />
+			</ElementGroup>
+		</ElementGroup>
+	</ElementGroup>
+</Body>
